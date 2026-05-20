@@ -1,0 +1,182 @@
+[
+  {
+    "note_id": "1",
+    "primary_condition": "epilepsy",
+    "note_text": "14-year-old male with generalized epilepsy, stable on current lamotrigine dose. No seizures in past 6 months. Reports doing well academically and socially. No concerns with mood, anxiety, or sleep. Denies depressive or anxious symptoms. No psychiatric history. Continues to follow up with neurology every 6 months. No mental health referral made at this time.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": false,
+    "gold_severity": "none",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "2",
+    "primary_condition": "migraine",
+    "note_text": "8-year-old female with history of migraine headaches, occurring 1-2x/month. Headaches are controlled with acetaminophen. Mother reports increased irritability and mild worry about school recently, but no significant changes in behavior. No meeting with counselor. No sleep disturbance, appetite changes, or anhedonia. Plan: continue monitoring, consider counseling if symptoms persist.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "mild",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "3",
+    "primary_condition": "seizure disorder",
+    "note_text": "12-year-old nonbinary child with focal seizures, well-controlled on oxcarbazepine. During visit, caregiver shares that patient is increasingly anxious about attending school and social events. Sleep is disrupted, with difficulty falling asleep. No formal therapy yet, but is on waitlist for mental health services. No depressive symptoms reported.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "moderate",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "4",
+    "primary_condition": "epilepsy",
+    "note_text": "16-year-old female with juvenile myoclonic epilepsy, managed with valproic acid. Patient reports worry about future seizures, especially before exams. Denies low mood or loss of interest. She has been seeing a school counselor weekly for stress management. No major changes in seizure frequency.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "mild",
+    "gold_has_existing_care": true
+  },
+  {
+    "note_id": "5",
+    "primary_condition": "migraine",
+    "note_text": "10-year-old male presents for follow-up of migraines. Headaches are more frequent (3x/week). Mother notes he is increasingly withdrawn and seems sad, with poor appetite and lack of motivation for usual activities. No current therapy or mental health support. Will refer to psychology for assessment.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": true,
+    "gold_severity": "moderate",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "6",
+    "primary_condition": "seizure disorder",
+    "note_text": "7-year-old female with remote history of febrile seizures. No seizures since age 4. No current medication. Routine follow-up. Parents deny any mood or behavioral concerns, and patient appears happy and interactive in clinic. No evidence of anxiety or depression. No mental health involvement.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": false,
+    "gold_severity": "none",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "7",
+    "primary_condition": "epilepsy",
+    "note_text": "15-year-old male with poorly controlled epilepsy, multiple medications. Reports moderate trouble with sleep, persistent worry about academic performance, and occasional panic attacks. No prior mental health evaluation. Denies depressive symptoms, but does acknowledge increased frustration.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "moderate",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "8",
+    "primary_condition": "migraine",
+    "note_text": "13-year-old female with migraines since age 11. Headache frequency down to once per month. Patient continues to see therapist for anxiety and has improved coping skills. No current depressive symptoms. Sleep and appetite normal.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "mild",
+    "gold_has_existing_care": true
+  },
+  {
+    "note_id": "9",
+    "primary_condition": "seizure disorder",
+    "note_text": "6-year-old male with complex partial seizures, stable on levetiracetam. At home, parents notice increased clinginess and complaints of 'bad dreams'. Difficult to assess for anxiety; no clear evidence of depression. No established mental health care. Will monitor and reassess next visit.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "mild",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "10",
+    "primary_condition": "migraine",
+    "note_text": "17-year-old female with chronic migraines, also treated for major depressive disorder and generalized anxiety disorder. Currently sees psychiatry and therapist biweekly. Reports severe anxiety before school; describes low mood, poor energy, and frequent crying spells. Medications adjusted recently. Will continue close follow-up.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": true,
+    "gold_severity": "severe",
+    "gold_has_existing_care": true
+  },
+  {
+    "note_id": "11",
+    "primary_condition": "epilepsy",
+    "note_text": "11-year-old male with absence epilepsy, controlled on ethosuximide. No breakthrough seizures. Patient appears quiet, occasionally has trouble making friends, but denies sadness or nervousness. No counseling or therapy. Possible social anxiety but family declines further evaluation at this time.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "mild",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "12",
+    "primary_condition": "headache",
+    "note_text": "9-year-old female with tension-type headaches. Symptoms increase during test weeks. No reported issues with mood, but mother mentions occasional stomach aches before school. No history of counseling. No current concerns for anxiety or depression per parent.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": false,
+    "gold_severity": "none",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "13",
+    "primary_condition": "epilepsy",
+    "note_text": "16-year-old male with temporal lobe epilepsy. Mother reports that patient is frequently irritable and expresses hopelessness about his health. Appetite is poor, grades have dropped, and he isolates from friends. No current mental health support. Referred to psychiatry.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": true,
+    "gold_severity": "severe",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "14",
+    "primary_condition": "migraine",
+    "note_text": "12-year-old female with migraines, frequency improved with topiramate. Reports mild anxiety in social settings, but maintains friendships. No depressive symptoms. Continues to see school counselor as needed.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": false,
+    "gold_severity": "mild",
+    "gold_has_existing_care": true
+  },
+  {
+    "note_id": "15",
+    "primary_condition": "seizure disorder",
+    "note_text": "5-year-old male with history of infantile spasms, seizure-free for 2 years. Parents report no concerns with mood, behavior, or socialization. No anxiety or depression observed. No mental health care involved.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": false,
+    "gold_severity": "none",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "16",
+    "primary_condition": "migraine",
+    "note_text": "15-year-old nonbinary patient with chronic migraine. Patient describes moderate anxiety about missing school and falling behind. Also endorses fatigue and occasional low mood. Currently in therapy with psychologist.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": true,
+    "gold_severity": "moderate",
+    "gold_has_existing_care": true
+  },
+  {
+    "note_id": "17",
+    "primary_condition": "epilepsy",
+    "note_text": "13-year-old female with focal epilepsy, infrequent seizures on carbamazepine. Denies mood or anxiety symptoms, but family notes she is sometimes 'moody.' No formal assessment. Not currently in therapy. Plan to monitor and reassess if concerns persist.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": false,
+    "gold_severity": "none",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "18",
+    "primary_condition": "headache",
+    "note_text": "8-year-old male with primary headache disorder. He has been more withdrawn, and mother notes frequent worry and occasional tearfulness. No mental health provider involved. Will discuss referral to child psychology for further evaluation.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": true,
+    "gold_severity": "mild",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "19",
+    "primary_condition": "seizure disorder",
+    "note_text": "10-year-old female with idiopathic seizure disorder, well controlled. No seizures in over a year. Patient denies sadness, nervousness, or behavioral changes. No counseling or mental health services. No signs of anxiety or depression.",
+    "gold_anxiety_present": false,
+    "gold_depression_present": false,
+    "gold_severity": "none",
+    "gold_has_existing_care": false
+  },
+  {
+    "note_id": "20",
+    "primary_condition": "migraine",
+    "note_text": "17-year-old male with chronic migraine, reports severe anxiety about upcoming college transition. Describes difficulty sleeping, palpitations, and occasional sadness. Continues seeing psychiatrist for anxiety management. Appetite normal.",
+    "gold_anxiety_present": true,
+    "gold_depression_present": true,
+    "gold_severity": "severe",
+    "gold_has_existing_care": true
+  }
+]
